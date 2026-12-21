@@ -1,0 +1,33 @@
+{
+ "n": 3569,
+ "name": "Flash & Studio Light Practice Coach",
+ "function": "plans a gentle practice routine for studio frames: sessions, frames, review time and a 4-week goal",
+ "palette": "#fde68a",
+ "layout": "pilltop",
+ "port": 35690,
+ "defaults": [
+  3.0,
+  36.0,
+  36.0,
+  25.0
+ ],
+ "result": [
+  1.8,
+  108.0,
+  27.0,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Frames per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Frames per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M66 8 L28 68 H56 L46 112 L92 48 H62Z\" fill=\"#fde68a\"/><circle cx=\"60\" cy=\"60\" r=\"52\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"5\" stroke-dasharray=\"10 8\" opacity=\".65\"/></svg>"
+}
